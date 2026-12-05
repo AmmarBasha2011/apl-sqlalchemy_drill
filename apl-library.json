@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_drill",
+  "package": "sqlalchemy_drill",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_drill — مكتبة sqlalchemy_drill للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_drill للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_drill.",
+  "entry": "sqlalchemy_drill_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy_drill"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_drill"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_drill"
+}
