@@ -3,7 +3,7 @@
  "package": "sqlalchemy_drill",
  "version": "1.0.0",
  "title": "مكتبة sqlalchemy_drill للغة APL",
- "description": "مكتبة sqlalchemy_drill للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_drill.",
+ "description": "الاستعلام من Apache Drill عبر SQLAlchemy بأسماء عربية: اللهجة والاتصال.",
  "entry": "sqlalchemy_drill_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
